@@ -2,19 +2,20 @@
 #
 # SPDX-License-Identifier: MPL-2.0
 
+from __future__ import annotations
+
+import json
 import os
 import subprocess
-import json
 from pathlib import Path
-from typing import Tuple, Union
-import numpy as np
 
+import numpy as np
 
 exec_name = "miescat.exe" if os.name == "nt" else "miescat"
 DEFAULT_EXECUTABLE = Path(__file__).parent / exec_name
 
 
-def run_console(program: Path, *args: str) -> Tuple[str, str, int]:
+def run_console(program: Path, *args: str) -> tuple[str, str, int]:
     result = subprocess.run(
         [str(program)] + list(args),
         capture_output=True,
@@ -28,7 +29,7 @@ def compute_mie_scattering(m_real: float,
                            m_img: float,
                            radius: float,
                            wavelength: float,
-                           executable: Union[Path, str]=DEFAULT_EXECUTABLE
+                           executable: Path | str=DEFAULT_EXECUTABLE
                            ) -> dict:
     executable_path = Path(executable)
     output, _, _ = run_console(

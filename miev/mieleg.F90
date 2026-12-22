@@ -4,7 +4,7 @@
 
 ! Compute Mie scattering properties for a single sphere using the MIEV0 code.
 program miescat
-use iso_fortran_env, only: real64
+use, intrinsic :: iso_fortran_env, only: real64
 implicit none(type, external)
 
 ! interface to MIEV0 subroutine

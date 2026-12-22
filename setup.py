@@ -3,10 +3,11 @@
 # SPDX-License-Identifier: MPL-2.0
 
 import os
-from pathlib import Path
 import shutil
 import subprocess
-from setuptools import setup, find_packages, Distribution
+from pathlib import Path
+
+from setuptools import Distribution, find_packages, setup
 from setuptools.command.build_py import build_py as _build_py
 
 

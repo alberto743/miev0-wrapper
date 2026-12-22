@@ -4,7 +4,8 @@
 
 import argparse
 import json
-from .mie import compute_mie_scattering, DEFAULT_EXECUTABLE
+
+from .mie import DEFAULT_EXECUTABLE, compute_mie_scattering
 
 
 def parse_args(argv=None):

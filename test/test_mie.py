@@ -3,8 +3,10 @@
 # SPDX-License-Identifier: MPL-2.0
 
 import math
+
 import numpy as np
 import pytest
+
 import miescat
 
 

@@ -2,11 +2,10 @@
 #
 # SPDX-License-Identifier: MPL-2.0
 
-from .mie import compute_mie_scattering, Mie
-from .cli import DEFAULT_EXECUTABLE as default_executable
-
+from .cli import DEFAULT_EXECUTABLE as default_executable  # noqa: F401
+from .mie import Mie, compute_mie_scattering
 
 __all__ = [
-    "compute_mie_scattering",
-    "Mie"
+    "Mie",
+    "compute_mie_scattering"
 ]

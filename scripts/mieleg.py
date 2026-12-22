@@ -4,10 +4,10 @@
 #
 # SPDX-License-Identifier: MPL-2.0
 
-import subprocess
-from pathlib import Path
 import argparse
 import json
+import subprocess
+from pathlib import Path
 
 
 def run_console(program, workdir, *args):
